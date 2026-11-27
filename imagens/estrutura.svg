@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="580" viewBox="0 0 760 580" font-family="Segoe UI, Calibri, Arial, sans-serif">
+<rect x="1" y="1" width="758" height="578" rx="14" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="1.5"/>
+<rect x="1" y="1" width="758" height="40" rx="14" fill="#1F3B57"/>
+<rect x="1" y="20" width="758" height="21" fill="#1F3B57"/>
+<text x="22" y="27" fill="#FFFFFF" font-size="16" font-weight="600">Estrutura do repositório</text>
+<line x1="62" y1="81" x2="62" y2="525" stroke="#D7E0EA" stroke-width="1.4"/>
+<line x1="104" y1="174" x2="104" y2="494" stroke="#D7E0EA" stroke-width="1.4"/>
+<path d="M34 61 h6 l2 -3 h9 a2 2 0 0 1 2 2 v12 a2 2 0 0 1 -2 2 h-17 a2 2 0 0 1 -2 -2 v-11 a2 2 0 0 1 2 -2 z" fill="#2E5A86"/>
+<text x="62" y="71" fill="#1F3B57" font-size="15" font-weight="700">Prof_Isa/</text>
+<text x="158.8" y="71" fill="#8A98A8" font-size="12.5" font-style="italic">raiz do repositório</text>
+<line x1="62" y1="97" x2="73" y2="97" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M76 89 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M87 89 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="79" y="99" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="79" y="103" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="104" y="102" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">README.md</text>
+<text x="193.60000000000002" y="102" fill="#8A98A8" font-size="12.5" font-style="italic">documentação principal (renderizada no GitHub)</text>
+<line x1="62" y1="128" x2="73" y2="128" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M76 120 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M87 120 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="79" y="130" width="9" height="1.6" rx="0.8" fill="#2E5A86"/><rect x="79" y="134" width="7" height="1.6" rx="0.8" fill="#2E5A86"/></g>
+<text x="104" y="133" fill="#2E5A86" font-size="15" font-weight="600" font-family="Consolas, monospace">relatorio-bruteforce-dio.docx</text>
+<text x="361.6" y="133" fill="#8A98A8" font-size="12.5" font-style="italic">versão relatório corporativo</text>
+<line x1="62" y1="159" x2="73" y2="159" stroke="#D7E0EA" stroke-width="1.4"/>
+<path d="M76 154 h6 l2 -3 h9 a2 2 0 0 1 2 2 v12 a2 2 0 0 1 -2 2 h-17 a2 2 0 0 1 -2 -2 v-11 a2 2 0 0 1 2 -2 z" fill="#2E5A86"/>
+<text x="104" y="164" fill="#1F3B57" font-size="15" font-weight="700">imagens/</text>
+<text x="191.6" y="164" fill="#8A98A8" font-size="12.5" font-style="italic">evidências</text>
+<line x1="104" y1="190" x2="115" y2="190" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 182 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 182 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="192" width="9" height="1.6" rx="0.8" fill="#2E7D5B"/><rect x="121" y="196" width="7" height="1.6" rx="0.8" fill="#2E7D5B"/></g>
+<text x="146" y="195" fill="#2E7D5B" font-size="15" font-weight="600" font-family="Consolas, monospace">00-topologia.png</text>
+<line x1="104" y1="221" x2="115" y2="221" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 213 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 213 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="223" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="227" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="226" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">02-nmap-metasploitable.txt</text>
+<line x1="104" y1="252" x2="115" y2="252" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 244 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 244 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="254" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="258" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="257" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">03-enum4linux.txt</text>
+<line x1="104" y1="283" x2="115" y2="283" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 275 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 275 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="285" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="289" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="288" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">10-medusa-ftp.txt</text>
+<line x1="104" y1="314" x2="115" y2="314" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 306 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 306 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="316" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="320" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="319" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">12-hydra-ftp.txt</text>
+<line x1="104" y1="345" x2="115" y2="345" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 337 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 337 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="347" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="351" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="350" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">21-hydra-dvwa.txt</text>
+<line x1="104" y1="376" x2="115" y2="376" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 368 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 368 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="378" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="382" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="381" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">30-medusa-smb-spray.txt</text>
+<line x1="104" y1="407" x2="115" y2="407" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 399 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 399 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="409" width="9" height="1.6" rx="0.8" fill="#2E7D5B"/><rect x="121" y="413" width="7" height="1.6" rx="0.8" fill="#2E7D5B"/></g>
+<text x="146" y="412" fill="#2E7D5B" font-size="15" font-weight="600" font-family="Consolas, monospace">11- / 22- / 32-*.png</text>
+<text x="328.0" y="412" fill="#8A98A8" font-size="12.5" font-style="italic">prints de validação</text>
+<line x1="62" y1="438" x2="73" y2="438" stroke="#D7E0EA" stroke-width="1.4"/>
+<path d="M76 433 h6 l2 -3 h9 a2 2 0 0 1 2 2 v12 a2 2 0 0 1 -2 2 h-17 a2 2 0 0 1 -2 -2 v-11 a2 2 0 0 1 2 -2 z" fill="#2E5A86"/>
+<text x="104" y="443" fill="#1F3B57" font-size="15" font-weight="700">wordlists/</text>
+<line x1="104" y1="469" x2="115" y2="469" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 461 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 461 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="471" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="475" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="474" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">users.txt</text>
+<line x1="104" y1="500" x2="115" y2="500" stroke="#D7E0EA" stroke-width="1.4"/>
+<g><path d="M118 492 h11 l6 6 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-16.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#FFFFFF" stroke="#B9C6D4" stroke-width="1.2"/><path d="M129 492 v6 h6" fill="none" stroke="#B9C6D4" stroke-width="1.2"/><rect x="121" y="502" width="9" height="1.6" rx="0.8" fill="#8A98A8"/><rect x="121" y="506" width="7" height="1.6" rx="0.8" fill="#8A98A8"/></g>
+<text x="146" y="505" fill="#33404D" font-size="15" font-weight="500" font-family="Consolas, monospace">passwords.txt</text>
+<line x1="62" y1="531" x2="73" y2="531" stroke="#D7E0EA" stroke-width="1.4"/>
+<path d="M76 526 h6 l2 -3 h9 a2 2 0 0 1 2 2 v12 a2 2 0 0 1 -2 2 h-17 a2 2 0 0 1 -2 -2 v-11 a2 2 0 0 1 2 -2 z" fill="#2E5A86"/>
+<text x="104" y="536" fill="#1F3B57" font-size="15" font-weight="700">scripts/</text>
+<text x="191.6" y="536" fill="#8A98A8" font-size="12.5" font-style="italic">opcional</text>
+</svg>

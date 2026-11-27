@@ -1,0 +1,12 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+GENERAL: Parallel Hosts: 1 Parallel Logins: 4
+GENERAL: Total Hosts: 1 
+GENERAL: Total Users: 1
+GENERAL: Total Passwords: 8
+2026-11-27 09:41:47 ACCOUNT CHECK: [ftp] Host: 192.168.41.129 (1 of 1, 0 complete) User: msfadmin (1 of 1, 0 complete) Password: msfadmin (1 of 8 complete)
+2026-11-27 09:41:47 ACCOUNT FOUND: [ftp] Host: 192.168.41.129 User: msfadmin Password: msfadmin [SUCCESS]
+2026-11-27 09:41:50 ACCOUNT CHECK: [ftp] Host: 192.168.41.129 (1 of 1, 0 complete) User: msfadmin (1 of 1, 1 complete) Password: admin (2 of 8 complete)
+2026-11-27 09:41:50 ACCOUNT CHECK: [ftp] Host: 192.168.41.129 (1 of 1, 0 complete) User: msfadmin (1 of 1, 1 complete) Password: 123456 (3 of 8 complete)
+2026-11-27 09:41:50 ACCOUNT CHECK: [ftp] Host: 192.168.41.129 (1 of 1, 0 complete) User: msfadmin (1 of 1, 1 complete) Password: password (4 of 8 complete)
+GENERAL: Medusa has finished.

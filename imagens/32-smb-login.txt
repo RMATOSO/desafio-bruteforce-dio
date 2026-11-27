@@ -1,0 +1,27 @@
+# Validação do acesso — Cenário C (SMB)
+# Comando: smbclient -L //192.168.41.129 -U msfadmin
+# Controle negativo: primeiro uma senha errada (falha), depois a senha correta (lista os shares).
+
+$ smbclient -L //192.168.41.129 -U msfadmin
+Password for [WORKGROUP\msfadmin]:        # (senha incorreta de propósito)
+session setup failed: NT_STATUS_LOGON_FAILURE
+
+$ smbclient -L //192.168.41.129 -U msfadmin
+Password for [WORKGROUP\msfadmin]:        # (senha correta: msfadmin)
+
+        Sharename       Type      Comment
+        ---------       ----      -------
+        print$          Disk      Printer Drivers
+        tmp             Disk      oh noes!
+        opt             Disk
+        IPC$            IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+        ADMIN$          IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+        msfadmin        Disk      Home Directories
+Reconnecting with SMB1 for workgroup listing.
+
+        Server               Comment
+        ---------            -------
+
+        Workgroup            Master
+        ---------            -------
+        WORKGROUP            METASPLOITABLE

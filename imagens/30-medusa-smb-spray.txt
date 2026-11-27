@@ -1,0 +1,36 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+GENERAL: Parallel Hosts: 1 Parallel Logins: 1
+GENERAL: Total Hosts: 1 
+GENERAL: Total Users: 7
+GENERAL: Total Passwords: 1
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name: 
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-11-27 10:14:29 ACCOUNT CHECK: [smbnt] Host: 192.168.41.129 (1 of 1, 0 complete) User: msfadmin (1 of 7, 0 complete) Password: msfadmin (1 of 1 complete)
+2026-11-27 10:14:29 ACCOUNT FOUND: [smbnt] Host: 192.168.41.129 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name: 
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-11-27 10:14:29 ACCOUNT CHECK: [smbnt] Host: 192.168.41.129 (1 of 1, 0 complete) User: user (2 of 7, 1 complete) Password: msfadmin (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name: 
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-11-27 10:14:29 ACCOUNT CHECK: [smbnt] Host: 192.168.41.129 (1 of 1, 0 complete) User: service (3 of 7, 2 complete) Password: msfadmin (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name: 
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-11-27 10:14:29 ACCOUNT CHECK: [smbnt] Host: 192.168.41.129 (1 of 1, 0 complete) User: postgres (4 of 7, 3 complete) Password: msfadmin (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name: 
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-11-27 10:14:29 ACCOUNT CHECK: [smbnt] Host: 192.168.41.129 (1 of 1, 0 complete) User: root (5 of 7, 4 complete) Password: msfadmin (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name: 
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-11-27 10:14:29 ACCOUNT CHECK: [smbnt] Host: 192.168.41.129 (1 of 1, 0 complete) User: ftp (6 of 7, 5 complete) Password: msfadmin (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name: 
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-11-27 10:14:29 ACCOUNT CHECK: [smbnt] Host: 192.168.41.129 (1 of 1, 0 complete) User: backup (7 of 7, 6 complete) Password: msfadmin (1 of 1 complete)
+GENERAL: Medusa has finished.
